@@ -5,11 +5,11 @@ Laporan proyek UAS aplikasi Senada (kerja kelompok yang adil dan kelihatan).
 ## Pembagian bab
 | Bab | Isi | Penulis |
 |---|---|---|
-| 1 | Pendahuluan | (nama teman) |
-| 2 | Landasan teori | (nama teman) |
+| 1 | Pendahuluan | Aura |
+| 2 | Landasan teori | Aura |
 | 3 | Analisis dan perancangan | Risky |
 | 4 | Implementasi dan pengujian | Risky |
-| 5 | Penutup | (nama teman) |
+| 5 | Penutup | Aura |
 
 ## Struktur folder
 - `bab/` : tulisan tiap bab (satu file per bab)
